@@ -1,5 +1,5 @@
 
-![GitHub Banner](logo_im.png)
+![GitHub Banner](benner.png)
 <!--
 **ranimbenarfi31-glitch/ranimbenarfi31-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

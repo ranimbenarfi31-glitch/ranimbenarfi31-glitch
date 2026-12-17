@@ -1,6 +1,5 @@
 
 ![GitHub Banner](benner.png)
-# 💜 Hi, I'm Ranim Ben Arfi
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=180&section=header&text=RANIM%20BEN%20ARFI&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />

@@ -6,9 +6,9 @@
 
 \<h3 align="center">TECHNOLOGIES INFORMATIQUES | Web Development\</h3>
 
-\<p align="center">   💻 Student in Information Technology\<br>   🌱 Learning Web Development & Programming\<br>   🚀 Building projects and improving my skills \</p>
+<p align="center">   💻 Student in Information Technology <br>
+  🌱 Learning Web Development & Programming\<br>   🚀 Building projects and improving my skills </p>
 
----
 
 ## 💜 About Me
 

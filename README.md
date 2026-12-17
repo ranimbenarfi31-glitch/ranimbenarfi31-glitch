@@ -21,11 +21,11 @@
 
 ## 🛠️ Technologies & Tools
 
-\<p align="center">
+<p align="center">
 &#x20; HTML • CSS • JavaScript • C • Python
-&#x20; \<br>
+&#x20; <br>
 &#x20; Git • GitHub
-\</p>
+</p>
 
 ## 🎯 My Goal
 
@@ -33,9 +33,9 @@ To become a skilled developer and create useful, creative projects.
 
 ---
 
-\<p align="center">
-&#x20; \<b>Thanks for visiting my profile! 💜\</b>
-\</p>
+<p align="center">
+&#x20; <b>Thanks for visiting my profile! 💜</b>
+</p>
 
 <!--
 **ranimbenarfi31-glitch/ranimbenarfi31-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
